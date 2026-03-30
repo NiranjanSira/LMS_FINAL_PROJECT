@@ -1,0 +1,6 @@
+Entities:
+User -> Membership -> Transaction -> Book
+
+Relations:
+Membership issues Book via Transaction
+Transaction generates Fine

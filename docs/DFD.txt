@@ -1,0 +1,9 @@
+Level 0 DFD:
+User/Admin -> LMS -> Database
+
+Processes:
+1. Login
+2. Manage Books
+3. Manage Membership
+4. Transactions
+5. Reports
